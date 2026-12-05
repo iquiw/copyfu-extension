@@ -194,8 +194,8 @@ importers:
         specifier: ^5.0.9
         version: 5.0.9
       '@wxt-dev/auto-icons':
-        specifier: ^1.1.2
-        version: 1.1.2(@types/node@26.1.1)(wxt@0.21.5(esbuild@0.28.1)(eslint@9.39.4(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.14)(typescript@6.0.3)(vite@8.3.4(@types/node@26.1.1)(esbuild@0.28.1)(jiti@2.7.0))(web-ext@10.8.0(jiti@2.7.0)(supports-color@7.2.0)))
+        specifier: ^2.0.0
+        version: 2.0.0(@types/node@26.1.1)(wxt@0.21.5(esbuild@0.28.1)(eslint@9.39.4(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.14)(typescript@6.0.3)(vite@8.3.4(@types/node@26.1.1)(esbuild@0.28.1)(jiti@2.7.0))(web-ext@10.8.0(jiti@2.7.0)(supports-color@7.2.0)))
       '@wxt-dev/module-svelte':
         specifier: ^2.0.5
         version: 2.0.5(svelte@5.59.2)(vite@8.3.4(@types/node@26.1.1)(esbuild@0.28.1)(jiti@2.7.0))(wxt@0.21.5(esbuild@0.28.1)(eslint@9.39.4(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.14)(typescript@6.0.3)(vite@8.3.4(@types/node@26.1.1)(esbuild@0.28.1)(jiti@2.7.0))(web-ext@10.8.0(jiti@2.7.0)(supports-color@7.2.0)))
@@ -996,8 +996,8 @@ packages:
   '@webext-core/match-patterns@2.0.0':
     resolution: {integrity: sha512-EsyMMKfQuSE4rWCjP/TifwvUWlhC/OhiGn5OK3p9F0d57UmtLib0nzguzPKyxM1/kZV7SkE+jYXkE8gsdPRLmw==}
 
-  '@wxt-dev/auto-icons@1.1.2':
-    resolution: {integrity: sha512-tLBTgvAAPj5n9VTrNVgbkqSvcuKTZjppgrpGq6YnZ+oOj69bqOWQdFRMhHutTcs4tvIvhgJ80LmhwQXhUyyTxA==}
+  '@wxt-dev/auto-icons@2.0.0':
+    resolution: {integrity: sha512-U6W62V37RKlGWb2vdOouaD7Xv2cIuCsPzdRrgOWD9yp4obt23oIz/LG+evrFecP19GtWtOT7Q6HpN9eSQKzS2A==}
     peerDependencies:
       wxt: '>=0.19.0'
 
@@ -3493,7 +3493,7 @@ snapshots:
 
   '@webext-core/match-patterns@2.0.0': {}
 
-  '@wxt-dev/auto-icons@1.1.2(@types/node@26.1.1)(wxt@0.21.5(esbuild@0.28.1)(eslint@9.39.4(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.14)(typescript@6.0.3)(vite@8.3.4(@types/node@26.1.1)(esbuild@0.28.1)(jiti@2.7.0))(web-ext@10.8.0(jiti@2.7.0)(supports-color@7.2.0)))':
+  '@wxt-dev/auto-icons@2.0.0(@types/node@26.1.1)(wxt@0.21.5(esbuild@0.28.1)(eslint@9.39.4(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.14)(typescript@6.0.3)(vite@8.3.4(@types/node@26.1.1)(esbuild@0.28.1)(jiti@2.7.0))(web-ext@10.8.0(jiti@2.7.0)(supports-color@7.2.0)))':
     dependencies:
       defu: 6.1.7
       sharp: 0.35.5(@types/node@26.1.1)
