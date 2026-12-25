@@ -9,7 +9,7 @@
     "@wxt-dev/module-svelte": "^2.0.5",
     "svelte": "^5.60.2",
     "svelte-check": "^4.7.9",
-    "svelte-dnd-action": "^0.9.81",
+    "svelte-dnd-action": "^0.9.82",
     "tslib": "^2.9.1",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",
